@@ -16,7 +16,11 @@ This repository contains a pixel-perfect recreation of a Dribbble-inspired mobil
 
 ### Demo Video
 
-<video src="./assets/demo.mp4" width="300" controls="controls" muted="muted"></video>
+
+
+https://github.com/user-attachments/assets/e497d688-d19c-4d83-813a-19d71ed96202
+
+
 
 <br/><br/><br/>
 

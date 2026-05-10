@@ -14,26 +14,27 @@ This repository contains a pixel-perfect recreation of a Dribbble-inspired mobil
 
 ## Screenshots
 
-> _Add your screenshots below!_
+### Demo Video
+
+<video src="./assets/demo.mp4" width="300" controls="controls" muted="muted"></video>
+
+<br/><br/><br/>
 
 ### Sign In
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/8721e9df-0ede-4e67-aac6-c16ce2c6c509" />
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8721e9df-0ede-4e67-aac6-c16ce2c6c509" />
 
 <br/><br/><br/>
 
 ### Sign Up
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/b040d450-fee6-4593-929b-3990df83ed79" />
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b040d450-fee6-4593-929b-3990df83ed79" />
 
 <br/><br/><br/>
 
 ### Forgot Password
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/46c2c097-deb8-4d0a-b77f-210b0a845308" />
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/46c2c097-deb8-4d0a-b77f-210b0a845308" />
 
 <br/><br/><br/>
 
